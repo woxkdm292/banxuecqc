@@ -27,7 +27,7 @@
 
 ## 下载与安装
 
-最新正式版：[Releases](https://github.com/woxkdm292/ech-update/releases/latest)
+最新正式版：[Releases](https://github.com/woxkdm292/banxue-cqc/releases/latest)
 
 - 平台：Android 7.0 及以上
 - 安装：下载 APK 后按系统提示安装；新版本与旧版本使用同一签名，可直接覆盖安装，不需要卸载重装
